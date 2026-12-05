@@ -34,8 +34,7 @@ jobs:
       - name: Build frontend
         working-directory: frontend
         env:
-          NODE_OPTIONS: --openssl-legacy-provider
-          REACT_APP_API_URL: /
+          VITE_API_URL: /
         run: npm run build
   sast:
     name: SAST - Semgrep

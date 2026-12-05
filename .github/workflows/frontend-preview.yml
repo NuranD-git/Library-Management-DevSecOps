@@ -1,0 +1,41 @@
+name: Frontend modernization preview
+on:
+  push:
+    branches: [frontend-modernization]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Generate new dependency lockfile
+        working-directory: frontend
+        run: npm install --package-lock-only --ignore-scripts --strict-ssl=true --no-audit --no-fund
+      - name: Install dependencies
+        working-directory: frontend
+        run: npm ci --no-audit --no-fund
+      - name: Build frontend
+        working-directory: frontend
+        env:
+          VITE_API_URL: /
+        run: npm run build
+      - name: Audit dependencies
+        if: always()
+        working-directory: frontend
+        run: npm audit --audit-level=high
+      - name: Upload generated lockfile
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: vite-lockfile
+          path: frontend/package-lock.json
+          retention-days: 7

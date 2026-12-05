@@ -1,7 +1,7 @@
 import React, { useContext, useState } from 'react'
 import './Signin.css'
 import axios from 'axios'
-import { AuthContext } from '../Context/AuthContext.js'
+import { AuthContext } from '../Context/AuthContext.jsx'
 import Switch from '@material-ui/core/Switch';
 
 function Signin() {
@@ -12,7 +12,7 @@ function Signin() {
     const [error, setError] = useState("")
     const { dispatch } = useContext(AuthContext)
 
-    const API_URL = process.env.REACT_APP_API_URL
+    const API_URL = (import.meta.env.VITE_API_URL || '/')
     
     const loginCall = async (userCredential, dispatch) => {
         dispatch({ type: "LOGIN_START" });
