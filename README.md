@@ -1,0 +1,43 @@
+# Library Management System — DevSecOps
+
+**Collaborative academic cybersecurity project | IE3142 DevOps Security | Group 47 | 2026**
+
+A security-focused adaptation of an existing MIT-licensed MERN library management application. The academic project combined STRIDE threat modelling, secure coding, containerization and automated security scanning.
+
+> Portfolio preparation in progress. This repository is not a production-ready application. Do not deploy publicly or use real library/member data. Current portfolio runtime and security validation are pending.
+
+## My contribution
+
+**NuranD-git — Member 4: DevSecOps Pipeline Implementation & Security Automation**
+
+The submitted group report (Appendix C, p. 24) assigns me GitHub Actions CI/CD, four security checks, secrets management, dependency and Docker image upgrades, and repository documentation. The original Nuran branch contains 21 commits attributed to my GitHub account. See [contributions](docs/CONTRIBUTIONS.md) for evidence and team attribution.
+
+## Project scope
+
+- MERN architecture: React, Express/Node.js and MongoDB.
+- STRIDE threat model across four trust boundaries.
+- Four documented secure coding case studies.
+- GitHub Actions with Semgrep, npm audit, Gitleaks and Trivy.
+- Docker-based delivery and environment-based secrets configuration.
+
+## Historical academic results (September 2026)
+
+| Check | Reported result |
+| --- | --- |
+| Custom Semgrep scan | 13 to 0 findings |
+| npm audit | 17 to 0 vulnerabilities in reported local remediation scan |
+| Trivy | 0 Critical, 4 High, 14 Medium, 32 Low residual findings |
+
+These are historical results with scope and policy limitations, not fresh scans or a security certification. The original master CI run succeeded with report-only dependency and image scans; the latest Nuran full workflow failed its backend dependency audit and backend image scan. See [historical CI evidence](docs/CI-EVIDENCE.md).
+
+## Portfolio preparation
+
+The original branches have distinct histories and security implementations. The planned portfolio copy uses a reviewed master snapshot with selected Nuran-branch security improvements, a reconciled authentication model, and independent testing. Source import is not yet complete.
+
+## Attribution and licensing
+
+- Original application: [iampranavdhar](https://github.com/iampranavdhar), copyright Sai Pranavdhar Reddy N (2022).
+- Academic adaptation: [ChamikaR04/DevOps_Project](https://github.com/ChamikaR04/DevOps_Project), Group 47.
+- Reference snapshots: [master 050f1c3](https://github.com/ChamikaR04/DevOps_Project/commit/050f1c3d6dd808bb57e2eae159630262badb3d31), [Nuran 414289a](https://github.com/ChamikaR04/DevOps_Project/commit/414289aedb68b584b17615f87426d250327fb183).
+- Team redistribution permission confirmed by the portfolio maintainer.
+- Original [MIT license](LICENSE) retained. No claim of sole authorship.
