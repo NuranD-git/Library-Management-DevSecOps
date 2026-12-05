@@ -30,3 +30,9 @@ No live database, browser session, deployment or actual network isolation has be
 - [Second main run](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47497919399): build/tests, Semgrep, Gitleaks and frontend Trivy passed; both npm audit jobs and backend Trivy failed. Frontend runtime image passed the High/Critical threshold after Alpine upgrades.
 - [Compatible update preview](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47497967323): backend candidate 2 Moderate findings (0 High/Critical), frontend candidate 175 findings (9 Low, 120 Moderate, 36 High, 10 Critical).
 - [Diff review run](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47498513033): backend candidate gate passed; frontend candidate gate failed. Exact lockfile patches reviewed and applied with context validation. Repeat build and scan results are pending. No threshold was changed.
+
+## Integrated migration evidence
+
+- [Third main run](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47499388170): six of seven jobs passed, including 10/10 regression tests, both Trivy gates, backend audit (2 Moderate findings), Semgrep and Gitleaks. Frontend audit failed with 175 findings.
+- [Vite preview](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47500039775): Vite 7.3.8 production build passed; npm audit reported zero vulnerabilities.
+- [Lockfile verification](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47500349972): exact tested artifact checksum passed. Lockfile SHA-256 b9ebcf330a65c689d7103e6f7f4def5826bce27f5faee36b87c5a5e815e879b3; Git blob 0d97ebf09a566cd9a8139d1ebdb107f26412f2a0. Manifest compatibility and registry integrity fields reviewed. Integrated validation pending.
