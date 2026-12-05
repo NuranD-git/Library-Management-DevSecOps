@@ -1,0 +1,45 @@
+name: Compatible dependency remediation preview
+on:
+  push:
+    branches: [dependency-remediation]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        component: [backend, frontend]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Generate compatible lockfile updates
+        working-directory: ${{ matrix.component }}
+        run: |
+          set +e
+          npm audit fix --package-lock-only --ignore-scripts --no-fund --strict-ssl=true
+          status=$?
+          set -e
+          echo "Compatible remediation command exit status: $status"
+          git diff --stat
+          git diff -- package.json
+      - name: Audit proposed lockfile
+        working-directory: ${{ matrix.component }}
+        run: npm audit --audit-level=high
+      - name: Save candidate manifests for review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidate-${{ matrix.component }}
+          path: |
+            ${{ matrix.component }}/package.json
+            ${{ matrix.component }}/package-lock.json
+          retention-days: 7
