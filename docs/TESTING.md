@@ -24,3 +24,9 @@ Current findings include backend Mongoose, body-parser, multer and proxy-addr, l
 - The legacy react-scripts 4 toolchain may require a separate migration. Do not remove or suppress findings simply to pass CI.
 
 No live database, browser session, deployment or actual network isolation has been verified. The academic September scan evidence is separate from these new results. Do not deploy this application publicly.
+
+## Remediation evidence — December 5, 2026
+
+- [Second main run](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47497919399): build/tests, Semgrep, Gitleaks and frontend Trivy passed; both npm audit jobs and backend Trivy failed. Frontend runtime image passed the High/Critical threshold after Alpine upgrades.
+- [Compatible update preview](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47497967323): backend candidate 2 Moderate findings (0 High/Critical), frontend candidate 175 findings (9 Low, 120 Moderate, 36 High, 10 Critical).
+- [Diff review run](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47498513033): backend candidate gate passed; frontend candidate gate failed. Exact lockfile patches reviewed and applied with context validation. Repeat build and scan results are pending. No threshold was changed.
