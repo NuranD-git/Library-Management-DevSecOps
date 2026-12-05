@@ -1,0 +1,111 @@
+name: DevSecOps validation
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build-test:
+    name: Build and regression tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Install backend dependencies
+        working-directory: backend
+        run: npm ci --no-audit --no-fund
+      - name: Backend syntax and security regression tests
+        working-directory: backend
+        run: |
+          find . -path ./node_modules -prune -o -name '*.js' -type f -exec node --check {} \;
+          node --test tests/security.test.js
+      - name: Install frontend dependencies
+        working-directory: frontend
+        run: npm ci --no-audit --no-fund
+      - name: Build frontend
+        working-directory: frontend
+        env:
+          NODE_OPTIONS: --openssl-legacy-provider
+          REACT_APP_API_URL: /
+        run: npm run build
+  sast:
+    name: SAST - Semgrep
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Run custom blocking rules
+        env:
+          SEMGREP_SEND_METRICS: 'off'
+        run: |
+          python3 -m venv "$RUNNER_TEMP/semgrep"
+          "$RUNNER_TEMP/semgrep/bin/pip" install semgrep
+          "$RUNNER_TEMP/semgrep/bin/semgrep" scan --metrics=off --config .semgrep/security-rules.yml --error backend/routes backend/middleware backend/server.js
+  sca:
+    name: SCA - npm audit (${{ matrix.component }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        component: [backend, frontend]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Audit lockfile (block High and Critical)
+        working-directory: ${{ matrix.component }}
+        run: npm audit --audit-level=high
+  secrets:
+    name: Secrets - Gitleaks
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: gitleaks/gitleaks-action@v3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_ENABLE_COMMENTS: 'false'
+          GITLEAKS_ENABLE_UPLOAD_ARTIFACT: 'false'
+          GITLEAKS_ENABLE_SUMMARY: 'false'
+  container:
+    name: Container - Trivy (${{ matrix.component }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        component: [backend, frontend]
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Build image (no deployment)
+        run: docker build -t library-${{ matrix.component }}:ci ./${{ matrix.component }}
+      - name: Scan image (block High and Critical)
+        uses: aquasecurity/trivy-action@v0.36.0
+        with:
+          image-ref: library-${{ matrix.component }}:ci
+          scanners: vuln
+          format: table
+          severity: HIGH,CRITICAL
+          ignore-unfixed: false
+          exit-code: '1'

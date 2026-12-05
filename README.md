@@ -34,6 +34,10 @@ These are historical results with scope and policy limitations, not fresh scans 
 
 The original branches have distinct histories and security implementations. This portfolio copy uses the master application and selected security design improvements inspired by the Nuran branch. It removes temporary test authentication, enforces server-side administrator checks, introduces JWT sign-in, limits published ports, and restores npm TLS verification. These changes are subsequent portfolio maintenance, not original assignment evidence. Build, functional tests and security scans are pending.
 
+## DevSecOps validation
+
+The [security workflow](.github/workflows/security.yml) includes backend regression tests, frontend build, Semgrep, npm audit, Gitleaks and Trivy. High/Critical dependency and image findings block the workflow. See [pipeline policy](docs/CI-CD-PIPELINE.md) and [Actions](https://github.com/NuranD-git/Library-Management-DevSecOps/actions). New execution results are pending.
+
 ## Documentation
 
 - [Architecture](docs/ARCHITECTURE.md)
