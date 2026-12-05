@@ -4,7 +4,7 @@
 
 A security-focused adaptation of an existing MIT-licensed MERN library management application. The academic project combined STRIDE threat modelling, secure coding, containerization and automated security scanning.
 
-> Portfolio preparation in progress. This repository is not a production-ready application. Do not deploy publicly or use real library/member data. Current portfolio runtime and security validation are pending.
+> Reviewed source snapshot; validation in progress. This repository is not a production-ready application. Do not deploy publicly or use real library/member data. Current portfolio runtime and security validation are pending.
 
 ## My contribution
 
@@ -32,7 +32,14 @@ These are historical results with scope and policy limitations, not fresh scans 
 
 ## Portfolio preparation
 
-The original branches have distinct histories and security implementations. The planned portfolio copy uses a reviewed master snapshot with selected Nuran-branch security improvements, a reconciled authentication model, and independent testing. Source import is not yet complete.
+The original branches have distinct histories and security implementations. This portfolio copy uses the master application and selected security design improvements inspired by the Nuran branch. It removes temporary test authentication, enforces server-side administrator checks, introduces JWT sign-in, limits published ports, and restores npm TLS verification. These changes are subsequent portfolio maintenance, not original assignment evidence. Build, functional tests and security scans are pending.
+
+## Documentation
+
+- [Architecture](docs/ARCHITECTURE.md)
+- [Deployment](docs/DEPLOYMENT.md)
+- [Threat model](docs/THREAT-MODEL.md)
+- [Remediation and limitations](docs/VULNERABILITY-REMEDIATION.md)
 
 ## Attribution and licensing
 

@@ -1,0 +1,14 @@
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules/
+**/build/
+**/dist/
+*.log
+*.pem
+*.key
+*.p12
+*.db
+*.sqlite*
+*.zip
+.DS_Store

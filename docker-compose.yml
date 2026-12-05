@@ -1,0 +1,30 @@
+services:
+  mongodb:
+    image: mongo:8.0
+    volumes:
+      - mongo-data:/data/db
+    networks: [data]
+  backend:
+    build: ./backend
+    environment:
+      PORT: 4000
+      BIND_HOST: 0.0.0.0
+      MONGO_URL: mongodb://mongodb:27017/library
+      JWT_SECRET: "${JWT_SECRET:?Set a fresh local JWT secret}"
+    depends_on: [mongodb]
+    networks: [app, data]
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        REACT_APP_API_URL: /
+    ports:
+      - "127.0.0.1:3000:80"
+    depends_on: [backend]
+    networks: [app]
+networks:
+  app:
+  data:
+    internal: true
+volumes:
+  mongo-data:
