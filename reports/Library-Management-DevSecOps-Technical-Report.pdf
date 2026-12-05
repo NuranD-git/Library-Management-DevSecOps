@@ -1,0 +1,200 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 4 /Kids [5 0 R 7 0 R 9 0 R 11 0 R] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 4054 >>
+stream
+0.06 0.18 0.26 rg 0 762 595 80 re f
+0.73 0.89 0.88 rg BT /F2 10 Tf 1 0 0 1 44 817 Tm (DEVSECOPS / TECHNICAL PORTFOLIO) Tj ET
+1 1 1 rg BT /F2 23 Tf 1 0 0 1 44 786 Tm (Project overview & attribution) Tj ET
+0.13 0.20 0.27 rg BT /F2 25 Tf 1 0 0 1 44 732 Tm (Library Management System) Tj ET
+0.13 0.20 0.27 rg BT /F1 15 Tf 1 0 0 1 44 702 Tm (Secure CI/CD and DevSecOps portfolio report) Tj ET
+0.32 0.39 0.44 rg BT /F1 10 Tf 1 0 0 1 44 678 Tm (NuranD-git | IE3142 DevOps Security | Group 47 | 2026) Tj ET
+0.03 0.35 0.39 rg BT /F2 13 Tf 1 0 0 1 44 646 Tm (Executive summary) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 627 Tm (This collaborative academic project adapts an existing MIT-licensed MERN application. The) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 613 Tm (portfolio copy reconciles the group source, removes unsafe authentication behavior,) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 599 Tm (strengthens deployment defaults, and implements blocking security checks. On 5 December 2026,) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 585 Tm (the integrated main branch completed all seven CI jobs successfully. This is a controlled lab) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 571 Tm (project, not a production security certification.) Tj ET
+0.90 0.96 0.95 rg 44 542 507 26 re f
+0.03 0.35 0.39 rg BT /F2 12 Tf 1 0 0 1 54 548 Tm (7/7 CI jobs passed     |     10/10 regression tests passed) Tj ET
+0.90 0.96 0.95 rg 44 519 507 26 re f
+0.03 0.35 0.39 rg BT /F2 12 Tf 1 0 0 1 54 525 Tm (Frontend audit: 184 to 0     |     Backend audit: 8 to 2) Tj ET
+0.03 0.35 0.39 rg BT /F2 13 Tf 1 0 0 1 44 494 Tm (Individual contribution) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 475 Tm (Member 4 \(NuranD-git\): the assignment report, Appendix C, records GitHub Actions pipeline) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 461 Tm (implementation, Semgrep, npm audit, Gitleaks, Trivy, secrets management, dependency and Docker) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 447 Tm (image upgrades, and repository documentation. The original Nuran branch contains 21 commits) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 433 Tm (attributed to this account.) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 410 Tm (Selected original commits: e6fe95a \(Docker\), f122489 \(secrets\), dae72b8 \(SAST\), 766cd35 \(SCA\),) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 396 Tm (4113a34 \(Gitleaks\), df34db2 \(Trivy\), 7500550 \(build\), 8034aa0 \(JWT authorization\).) Tj ET
+0.03 0.35 0.39 rg BT /F2 13 Tf 1 0 0 1 44 365 Tm (Team and upstream credit) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 346 Tm (Member 1: architecture and STRIDE. Member 2: NoSQL injection and administrator authorization.) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 332 Tm (Member 3: password disclosure, missing null check and custom SAST rules. Member 4: pipeline) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 318 Tm (and automation. The group shared reflection, industry case study, references and review.) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 304 Tm (Original application: iampranavdhar, copyright Sai Pranavdhar Reddy N \(2022\); MIT license) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 290 Tm (retained. Group redistribution permission was confirmed. Later portfolio changes were) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 276 Tm (AI-assisted and are separate from the original coursework.) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 253 Tm (Original coursework used AI for concepts, debugging and wording; the group stated it reviewed,) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 239 Tm (ran and adapted the work. This report excludes student IDs, signatures, credentials and raw) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 225 Tm (screenshots.) Tj ET
+0.78 0.83 0.85 RG 44 45 m 551 45 l S
+0.32 0.39 0.44 rg BT /F1 9 Tf 1 0 0 1 44 27 Tm (NuranD-git  |  Academic lab portfolio  |  05 Dec 2026) Tj ET
+0.32 0.39 0.44 rg BT /F2 9 Tf 1 0 0 1 520 27 Tm (1 / 4) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 3576 >>
+stream
+0.06 0.18 0.26 rg 0 762 595 80 re f
+0.73 0.89 0.88 rg BT /F2 10 Tf 1 0 0 1 44 817 Tm (DEVSECOPS / TECHNICAL PORTFOLIO) Tj ET
+1 1 1 rg BT /F2 23 Tf 1 0 0 1 44 786 Tm (Architecture & threat model) Tj ET
+0.03 0.35 0.39 rg BT /F2 13 Tf 1 0 0 1 44 724 Tm (Reconciled application) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 705 Tm (React 17 / Vite 7 frontend is served by Nginx. Express / Node.js 22 uses MongoDB 8. The) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 691 Tm (backend runtime uses a non-root user. JWT sign-in uses signed, expiring tokens and reloads) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 677 Tm (account identity from the database; the frontend attaches the token to same-origin API calls.) Tj ET
+0.90 0.96 0.95 rg 44 648 507 26 re f
+0.03 0.35 0.39 rg BT /F2 12 Tf 1 0 0 1 54 654 Tm (Browser -> Nginx \(127.0.0.1:3000\) -> Express -> MongoDB) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 631 Tm (Only the frontend is published on host loopback; the backend and database use internal) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 617 Tm (container networking. The database network is marked internal. These are configured) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 603 Tm (boundaries, not verified runtime isolation. CI builds images but does not deploy them.) Tj ET
+0.03 0.35 0.39 rg BT /F2 13 Tf 1 0 0 1 44 572 Tm (STRIDE risk assessment \(original academic ratings\)) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 553 Tm (Spoofing | High | Signed JWT; verify server-side identity.) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 535 Tm (Tampering | High | Role checks and update field allowlists.) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 517 Tm (Repudiation | Medium | Central audit logging still pending.) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 499 Tm (Information disclosure | High | Protect member routes and omit hashes.) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 481 Tm (Denial of service | Medium | Controlled errors; rate limiting pending.) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 463 Tm (Elevation of privilege | High | Admin-only member creation; no role override.) Tj ET
+0.03 0.35 0.39 rg BT /F2 13 Tf 1 0 0 1 44 437 Tm (Four secure-coding cases) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 418 Tm (NoSQL authentication injection: validate string identifiers before lookup. Client-controlled) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 404 Tm (administrator authorization: require authenticated server-side roles. Password disclosure:) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 390 Tm (exclude hashes in queries and responses. Missing null check: handle absent book records with a) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 376 Tm (controlled 404. These controls are covered in part by the offline regression suite; no new) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 362 Tm (live exploit-and-fix run is claimed.) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 339 Tm (Original trust boundaries: browser/frontend, frontend/backend, backend/database and CI/Docker) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 325 Tm (host. The portfolio limits the first boundary to local lab access; production TLS, rate limits) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 311 Tm (and audit trails remain future work.) Tj ET
+0.78 0.83 0.85 RG 44 45 m 551 45 l S
+0.32 0.39 0.44 rg BT /F1 9 Tf 1 0 0 1 44 27 Tm (NuranD-git  |  Academic lab portfolio  |  05 Dec 2026) Tj ET
+0.32 0.39 0.44 rg BT /F2 9 Tf 1 0 0 1 520 27 Tm (2 / 4) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 3730 >>
+stream
+0.06 0.18 0.26 rg 0 762 595 80 re f
+0.73 0.89 0.88 rg BT /F2 10 Tf 1 0 0 1 44 817 Tm (DEVSECOPS / TECHNICAL PORTFOLIO) Tj ET
+1 1 1 rg BT /F2 23 Tf 1 0 0 1 44 786 Tm (CI/CD validation & remediation) Tj ET
+0.03 0.35 0.39 rg BT /F2 13 Tf 1 0 0 1 44 724 Tm (Blocking pipeline policy) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 705 Tm (GitHub Actions runs independent jobs for build/tests, Semgrep, Gitleaks, two npm audits and) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 691 Tm (two Docker/Trivy scans. Semgrep blocks custom-rule findings; npm audit and Trivy block) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 677 Tm (High/Critical findings, including unfixed image findings. Gitleaks blocks detected leaks. No) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 663 Tm (registry push or deployment occurs.) Tj ET
+0.03 0.35 0.39 rg BT /F2 13 Tf 1 0 0 1 44 632 Tm (Verified final run: 47532604322 \(5 Dec 2026\)) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 613 Tm (Build and regression tests | PASS | 10 tests, 0 failures; Vite build 5.77 s.) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 595 Tm (Semgrep | PASS | 4 custom rules on 7 files; 0 findings.) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 577 Tm (Gitleaks | PASS | No leaks detected in configured scan.) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 559 Tm (Backend npm audit | PASS | 2 Moderate; 0 High/Critical.) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 541 Tm (Frontend npm audit | PASS | 0 reported vulnerabilities.) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 523 Tm (Backend Trivy | PASS | Image built; High/Critical gate passed.) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 505 Tm (Frontend Trivy | PASS | Image built; High/Critical gate passed.) Tj ET
+0.03 0.35 0.39 rg BT /F2 13 Tf 1 0 0 1 44 479 Tm (Controlled remediation sequence) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 460 Tm (Initial run 47496721575 | 3/7 | Backend 8; frontend 184 audit findings.) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 442 Tm (OS updates 47497919399 | 4/7 | Frontend image gate passed.) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 424 Tm (Lockfile updates 47499388170 | 6/7 | Backend 2; frontend 175 findings.) Tj ET
+0.13 0.20 0.27 rg BT /F2 10.5 Tf 1 0 0 1 44 406 Tm (Integrated Vite run 47532604322 | 7/7 | Backend 2; frontend 0 findings.) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 388 Tm (Backend compatible updates included body-parser, Mongoose, multer and proxy-addr. Frontend) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 374 Tm (react-scripts was replaced by Vite, Axios was upgraded, and the exact successful lockfile was) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 360 Tm (transferred and committed \(224 entries\). Runtime Alpine packages were updated and fresh base) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 346 Tm (images pulled. No forced audit fix or relaxed security threshold was used.) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 323 Tm (The September report separately records SAST 13 to 0, a local audit 17 to 0, and Trivy) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 309 Tm (residual 0 Critical / 4 High / 14 Medium / 32 Low. Its master CI was report-only for npm audit) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 295 Tm (and Trivy. The Nuran full run failed two gates. Historical counts are not comparable to a) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 281 Tm (fresh scan without matching scope and databases.) Tj ET
+0.78 0.83 0.85 RG 44 45 m 551 45 l S
+0.32 0.39 0.44 rg BT /F1 9 Tf 1 0 0 1 44 27 Tm (NuranD-git  |  Academic lab portfolio  |  05 Dec 2026) Tj ET
+0.32 0.39 0.44 rg BT /F2 9 Tf 1 0 0 1 520 27 Tm (3 / 4) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 4296 >>
+stream
+0.06 0.18 0.26 rg 0 762 595 80 re f
+0.73 0.89 0.88 rg BT /F2 10 Tf 1 0 0 1 44 817 Tm (DEVSECOPS / TECHNICAL PORTFOLIO) Tj ET
+1 1 1 rg BT /F2 23 Tf 1 0 0 1 44 786 Tm (Evidence, limitations & release review) Tj ET
+0.03 0.35 0.39 rg BT /F2 13 Tf 1 0 0 1 44 724 Tm (Validation scope) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 705 Tm (The 10 backend tests use mocked database operations and synthetic identities:) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 691 Tm (missing/invalid/expired authorization, server-side role enforcement, owner checks, identifier) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 677 Tm (validation, password omission, protected route registration and missing-book handling. They do) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 663 Tm (not establish real HTTP, database, browser or multi-record transaction behavior. Both Docker) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 649 Tm (images built and passed the configured scan threshold; MongoDB image was not scanned by those) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 635 Tm (jobs.) Tj ET
+0.03 0.35 0.39 rg BT /F2 13 Tf 1 0 0 1 44 604 Tm (Residual risks and next actions) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 585 Tm (Two Moderate backend dependency findings remain. Deprecated React-era UI libraries, browser) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 571 Tm (token storage, unauthenticated internal MongoDB, incomplete input validation, rate limiting,) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 557 Tm (audit logging, action/package pinning and runtime isolation require review. Run local) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 543 Tm (end-to-end tests with synthetic records before making functionality claims. Zero audit) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 529 Tm (findings does not mean zero risk.) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 506 Tm (Publication review found inherited watermarked stock illustrations and external image URLs.) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 492 Tm (Group permission and the MIT software license do not establish rights to third-party media.) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 478 Tm (Keep this repository private until asset rights or replacements and history handling are) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 464 Tm (resolved. Scan all intended public refs and inspect CI logs before release. Source publication) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 450 Tm (is not permission to deploy publicly.) Tj ET
+0.03 0.35 0.39 rg BT /F2 13 Tf 1 0 0 1 44 419 Tm (Evidence index) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 400 Tm (Source: IE3142 Library Management DevSecOps final assignment report \(1 Oct 2026\), pp. 3-5,) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 386 Tm (12-17, 23-25. Academic report checklist contains unverified items; no blanket completion claim) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 372 Tm (is made.) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 349 Tm (Original team repository: https://github.com/ChamikaR04/DevOps_Project) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 326 Tm (Portfolio: https://github.com/NuranD-git/Library-Management-DevSecOps) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 303 Tm (CI evidence: append /actions/runs/47532604322 to the portfolio URL. Other run IDs:) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 289 Tm (47496721575, 47497919399, 47499388170, 47500039775 \(Vite preview\), 47500349972 \(lockfile) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 275 Tm (verification\). Original group runs: 36716710921, 36747855058, 36747855267.) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 252 Tm (Validated source commit: bb13673ef2f195217ef56fd908465aabae68969e. Lockfile Git blob:) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 238 Tm (0d97ebf09a566cd9a8139d1ebdb107f26412f2a0. Evidence snapshot: 5 December 2026. Original group) Tj ET
+0.13 0.20 0.27 rg BT /F1 10.5 Tf 1 0 0 1 44 224 Tm (repository unchanged.) Tj ET
+0.78 0.83 0.85 RG 44 45 m 551 45 l S
+0.32 0.39 0.44 rg BT /F1 9 Tf 1 0 0 1 44 27 Tm (NuranD-git  |  Academic lab portfolio  |  05 Dec 2026) Tj ET
+0.32 0.39 0.44 rg BT /F2 9 Tf 1 0 0 1 520 27 Tm (4 / 4) Tj ET
+endstream
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000134 00000 n 
+0000000204 00000 n 
+0000000279 00000 n 
+0000000415 00000 n 
+0000004520 00000 n 
+0000004656 00000 n 
+0000008283 00000 n 
+0000008420 00000 n 
+0000012202 00000 n 
+0000012340 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R >>
+startxref
+16688
+%%EOF

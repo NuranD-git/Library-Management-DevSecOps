@@ -4,7 +4,7 @@
 
 A security-focused adaptation of an existing MIT-licensed MERN library management application. The academic project combined STRIDE threat modelling, secure coding, containerization and automated security scanning.
 
-> Reviewed source snapshot; validation in progress. This repository is not a production-ready application. Do not deploy publicly or use real library/member data. Current portfolio runtime and security validation are pending.
+> Reviewed source snapshot; validation in progress. This repository is not a production-ready application. Do not deploy publicly or use real library/member data. Automated CI validation passed on the dated snapshot below; live application testing remains pending.
 
 ## My contribution
 
@@ -36,7 +36,11 @@ The original branches have distinct histories and security implementations. This
 
 ## DevSecOps validation
 
-The [security workflow](.github/workflows/security.yml) includes backend regression tests, frontend build, Semgrep, npm audit, Gitleaks and Trivy. High/Critical dependency and image findings block the workflow. See [pipeline policy](docs/CI-CD-PIPELINE.md) and [Actions](https://github.com/NuranD-git/Library-Management-DevSecOps/actions). The [first portfolio run](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47496721575) passed all 10 backend regression tests, frontend build, Semgrep and Gitleaks; dependency and container gates failed. The [subsequent main run](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47499388170) passed six of seven jobs. The [Vite migration preview](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47500039775) built successfully and reported zero frontend npm vulnerabilities. Its exact verified lockfile is included in this integrated snapshot; full repeat validation is pending. See [verified results and remediation](docs/TESTING.md).
+The [security workflow](.github/workflows/security.yml) includes backend regression tests, frontend build, Semgrep, npm audit, Gitleaks and Trivy. High/Critical dependency and image findings block the workflow. See [pipeline policy](docs/CI-CD-PIPELINE.md) and [Actions](https://github.com/NuranD-git/Library-Management-DevSecOps/actions). The [first portfolio run](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47496721575) passed all 10 backend regression tests, frontend build, Semgrep and Gitleaks; dependency and container gates failed. The [subsequent main run](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47499388170) passed six of seven jobs. The [Vite migration preview](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47500039775) built successfully and reported zero frontend npm vulnerabilities. Its exact verified lockfile is included in this integrated snapshot; the [integrated validation run](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47532604322) passed all seven jobs on December 5, 2026. Ten mocked backend regression tests passed; frontend npm audit reported zero findings and backend audit reported two Moderate findings. Both image scans passed the High/Critical gate. See [verified results and remediation](docs/TESTING.md).
+
+## Technical report
+
+[Read the sanitized portfolio technical report (PDF)](reports/Library-Management-DevSecOps-Technical-Report.pdf). This report distinguishes original group contributions from later AI-assisted portfolio changes and records the verified source snapshot and residual risks.
 
 ## Documentation
 
