@@ -36,7 +36,7 @@ The original branches have distinct histories and security implementations. This
 
 ## DevSecOps validation
 
-The [security workflow](.github/workflows/security.yml) includes backend regression tests, frontend build, Semgrep, npm audit, Gitleaks and Trivy. High/Critical dependency and image findings block the workflow. See [pipeline policy](docs/CI-CD-PIPELINE.md) and [Actions](https://github.com/NuranD-git/Library-Management-DevSecOps/actions). New execution results are pending.
+The [security workflow](.github/workflows/security.yml) includes backend regression tests, frontend build, Semgrep, npm audit, Gitleaks and Trivy. High/Critical dependency and image findings block the workflow. See [pipeline policy](docs/CI-CD-PIPELINE.md) and [Actions](https://github.com/NuranD-git/Library-Management-DevSecOps/actions). The [first portfolio run](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47496721575) passed all 10 backend regression tests, frontend build, Semgrep and Gitleaks; dependency and container gates failed. See [verified results and remediation](docs/TESTING.md).
 
 ## Documentation
 

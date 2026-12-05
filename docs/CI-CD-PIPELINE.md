@@ -17,3 +17,5 @@ This is an initial validation workflow; action release tags and the unpinned Sem
 ## How to run
 
 Open the Actions tab, select DevSecOps validation, and use Run workflow on main. The workflow also starts automatically after commits. Inspect failed jobs individually. Do not weaken thresholds merely to obtain a green run. Record actual outcomes and separate historical evidence from new runs.
+
+See [portfolio validation evidence](TESTING.md) for verified baseline outcomes and remediation status.

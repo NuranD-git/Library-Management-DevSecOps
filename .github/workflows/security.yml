@@ -99,7 +99,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Build image (no deployment)
-        run: docker build -t library-${{ matrix.component }}:ci ./${{ matrix.component }}
+        run: docker build --pull -t library-${{ matrix.component }}:ci ./${{ matrix.component }}
       - name: Scan image (block High and Critical)
         uses: aquasecurity/trivy-action@v0.36.0
         with:
