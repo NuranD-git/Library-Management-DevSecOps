@@ -13,12 +13,8 @@ function Footer() {
                 <div className='footer-data'>
                     <div className="contact-details">
                         <h1>Contact Us</h1>
-                        <p>Librarian</p>
-                        <p>Government School</p>
-                        <p>Visakhapatnam-530041</p>
-                        <p>Andhra Pradesh</p>
-                        <p>India</p>
-                        <p><b>Email:</b>demo@example.invalid</p>
+                        <p>Academic demonstration library</p>
+                        <p>Fictional records only; no public service.</p>
                     </div>
                     <div className='usefull-links'>
                         <h1>Usefull Links</h1>
@@ -29,9 +25,8 @@ function Footer() {
                     </div>
                     <div className='librarian-details'>
                         <h1>Librarian</h1>
-                        <p>Name</p>
-                        <p>Education</p>
-                        <p>Contact: +91 [removed-demo-number]</p>
+                        <p>Demonstration account</p>
+                        <p>No real contact details</p>
                     </div>
                 </div>
                 <div className="contact-social" >

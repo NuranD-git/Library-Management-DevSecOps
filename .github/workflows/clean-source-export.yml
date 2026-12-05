@@ -1,0 +1,43 @@
+name: Clean source publication candidate
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/clean-source-export.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Export tracked sanitized source without history
+        run: |
+          set -eu
+          git archive --format=zip --output="$RUNNER_TEMP/Library-Management-DevSecOps-clean-source.zip" HEAD -- .github/workflows/security.yml .gitignore .env.example .semgrep LICENSE README.md backend frontend docker-compose.yml docs reports
+          python3 - <<'PY'
+          import os, zipfile
+          from pathlib import PurePosixPath
+          p = os.path.join(os.environ['RUNNER_TEMP'], 'Library-Management-DevSecOps-clean-source.zip')
+          with zipfile.ZipFile(p) as z:
+              files = [n for n in z.namelist() if not n.endswith('/')]
+              for n in files:
+                  parts = PurePosixPath(n).parts
+                  assert '.git' not in parts and '..' not in parts
+                  assert not any(x in parts for x in ('node_modules', 'build', 'dist'))
+                  assert not (parts[-1].startswith('.env') and parts[-1] != '.env.example')
+                  assert parts[-1] not in ('ActiveBooks.png','BIN.jpg','History.png','Profile.png','Reserved.png','logo192.png','logo512.png','favicon.ico','yarn.lock')
+              assert 'reports/Library-Management-DevSecOps-Technical-Report.pdf' in files
+              assert '.github/workflows/security.yml' in files
+              assert 'frontend/package-lock.json' in files
+              print(f'Clean source export: {len(files)} tracked files; no Git history.')
+          PY
+          sha256sum "$RUNNER_TEMP/Library-Management-DevSecOps-clean-source.zip"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: clean-source-publication-candidate
+          path: ${{ runner.temp }}/Library-Management-DevSecOps-clean-source.zip
+          retention-days: 7

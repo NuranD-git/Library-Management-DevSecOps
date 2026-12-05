@@ -42,6 +42,10 @@ The [security workflow](.github/workflows/security.yml) includes backend regress
 
 [Read the sanitized portfolio technical report (PDF)](reports/Library-Management-DevSecOps-Technical-Report.pdf). This report distinguishes original group contributions from later AI-assisted portfolio changes and records the verified source snapshot and residual risks.
 
+## Publication status
+
+The [post-media-cleanup validation](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47533943980) passed all seven jobs. The repository remains a private evidence archive because historical commits contain inherited illustrations with unverified redistribution rights. See [publication review](docs/PUBLICATION-REVIEW.md) for the clean-source publication plan. Live browser, database and isolation tests remain outstanding.
+
 ## Documentation
 
 - [Architecture](docs/ARCHITECTURE.md)

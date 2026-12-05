@@ -22,3 +22,13 @@ Integrated CI passed 7/7 jobs ([evidence](https://github.com/NuranD-git/Library-
 ### Current-tree media remediation
 
 Removed five inherited illustrations with unverified reuse rights and replaced frontend remote image URLs and profile references with original local SVG placeholders. Removed external Google Fonts import. The inherited Semantic UI stylesheet CDN reference remains a separate external dependency; pin/vendor it in future and test dropdown styling. No claim of complete third-party rights clearance is made. Earlier commits and other branches still contain inherited images. No history rewrite or branch deletion has been performed. Obtain rights or use a fresh sanitized publication repository/history before public release.
+
+## Post-cleanup validation and clean publication plan
+
+[Run 47533943980](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47533943980), commit `968f7dbb182113dc5a9eabbaf8f493737bf307e0`, passed all seven jobs. Ten mocked tests passed; zero frontend audit findings, two Moderate backend findings, zero custom Semgrep findings, no Gitleaks leaks. Both image gates passed. This is a dated CI result, not evidence of browser or live database behavior.
+
+Removed inherited footer contact placeholders and unused legacy React icon assets; replaced the browser icon with the new original library SVG. Removed stale backend Yarn lockfile (npm is the supported package manager). The semantic UI CDN stylesheet remains, with related external-resource and runtime testing risks. Further review of all third-party dependencies and licensing is not equivalent to a legal clearance.
+
+### Publication strategy
+
+Preserve this private repository and its remediation history, including the original CI evidence. Do not expose the older branches by making this repository public. A new independent repository, initialized from a sanitized tracked-file ZIP (without .git metadata, old branches, original report, or Actions logs), is the safer publication route if original illustration rights are not established. Do not fork or clone with history for that purpose. The new repository must run its own CI and document its own evidence links; historical links may require access to this private archive. No force push or history deletion is required. The export is a release candidate, not a production-ready build.

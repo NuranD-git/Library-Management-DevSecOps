@@ -40,3 +40,7 @@ No live database, browser session, deployment or actual network isolation has be
 ## Final integrated validation — December 5, 2026
 
 [Run 47532604322](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47532604322), commit `bb13673ef2f195217ef56fd908465aabae68969e`: 7/7 jobs passed. Backend regression tests: 10/10; frontend production build passed (5.77 s); Semgrep: four custom rules on seven files, zero findings; Gitleaks: no leaks detected; frontend npm audit: zero findings; backend npm audit: two Moderate findings; both application container High/Critical gates passed. No security gate was relaxed. These are dated results for this source snapshot, not a live deployment or comprehensive security certification. MongoDB image was not included in the two image scans.
+
+## Post-media-cleanup validation
+
+[Run 47533943980](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47533943980) passed 7/7 jobs at commit `968f7dbb182113dc5a9eabbaf8f493737bf307e0`; 10 tests passed, frontend audit 0, backend audit 2 Moderate, custom Semgrep 0 findings, no Gitleaks leaks, both application image gates passed. Later release-preparation edits require their own validation.
