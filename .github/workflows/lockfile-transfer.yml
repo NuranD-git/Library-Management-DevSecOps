@@ -1,0 +1,23 @@
+name: Verify and transfer tested frontend lockfile
+on:
+  push:
+    branches: [frontend-modernization]
+    paths: ['.github/workflows/lockfile-transfer.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Retrieve exact successful preview artifact
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh api repos/${{ github.repository }}/actions/artifacts/15924048411/zip > "$RUNNER_TEMP/lock.zip"
+          unzip -p "$RUNNER_TEMP/lock.zip" package-lock.json > "$RUNNER_TEMP/package-lock.json"
+          echo "b9ebcf330a65c689d7103e6f7f4def5826bce27f5faee36b87c5a5e815e879b3  $RUNNER_TEMP/package-lock.json" | sha256sum -c -
+          echo LOCKFILE_BASE64_BEGIN
+          base64 -w 120 "$RUNNER_TEMP/package-lock.json"
+          echo LOCKFILE_BASE64_END
