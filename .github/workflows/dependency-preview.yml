@@ -31,6 +31,9 @@ jobs:
           echo "Compatible remediation command exit status: $status"
           git diff --stat
           git diff -- package.json
+          echo CANDIDATE_DIFF_BEGIN
+          git -c color.ui=never diff --no-ext-diff -- package.json package-lock.json
+          echo CANDIDATE_DIFF_END
       - name: Audit proposed lockfile
         working-directory: ${{ matrix.component }}
         run: npm audit --audit-level=high
