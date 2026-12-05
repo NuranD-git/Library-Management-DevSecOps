@@ -18,3 +18,7 @@ Keep this repository private until the reviewed source, documentation and releas
 ## Release review — December 5, 2026
 
 Integrated CI passed 7/7 jobs ([evidence](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47532604322)). The sanitized PDF excludes original private academic materials. Inherited third-party stock illustrations and remote media references need replacement or independently verified rights; team permission does not establish third-party media rights. Historical branches and commits retain original assets even after current-tree replacement. Keep private until rights/history concerns are resolved. Runtime browser/database tests, actual network isolation, residual application risks and a comprehensive privacy review remain outstanding.
+
+### Current-tree media remediation
+
+Removed five inherited illustrations with unverified reuse rights and replaced frontend remote image URLs and profile references with original local SVG placeholders. Removed external Google Fonts import. The inherited Semantic UI stylesheet CDN reference remains a separate external dependency; pin/vendor it in future and test dropdown styling. No claim of complete third-party rights clearance is made. Earlier commits and other branches still contain inherited images. No history rewrite or branch deletion has been performed. Obtain rights or use a fresh sanitized publication repository/history before public release.

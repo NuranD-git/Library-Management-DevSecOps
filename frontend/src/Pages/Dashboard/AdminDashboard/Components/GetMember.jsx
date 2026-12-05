@@ -62,7 +62,7 @@ function GetMember() {
             <div style={memberId === null ? { display: "none" } : {}}>
                 <div className="member-profile-content" id="profile@member" style={memberId === null ? { display: "none" } : {}}>
                     <div className="user-details-topbar">
-                        <img className="user-profileimage" src="./assets/images/Profile.png" alt=""></img>
+                        <img className="user-profileimage" src="/assets/images/profile-placeholder.svg" alt=""></img>
                         <div className="user-info">
                             <p className="user-name">{memberDetails?.userFullName}</p>
                             <p className="user-id">{memberDetails?.userType === "Student" ? memberDetails?.admissionId : memberDetails?.employeeId}</p>

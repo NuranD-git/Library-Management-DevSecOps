@@ -7,7 +7,7 @@ function Allbooks() {
       <div className="books">
         <div className="book-card">
           <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQp16xiXu1ZtTzbLy-eSwEK4Ng6cUpUZnuGbQ&usqp=CAU"
+            src="/assets/images/library-placeholder.svg"
             alt=""
           ></img>
           <p className="bookcard-title">Wings Of Fire</p>
@@ -19,7 +19,7 @@ function Allbooks() {
         </div>
         <div className="book-card">
           <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Rb2t6jA5ml7n57qdTZbAOWX1qSfsLCbaOA&usqp=CAU"
+            src="/assets/images/library-placeholder.svg"
             alt=""
           ></img>
           <p className="bookcard-title">The Power Of Your Subconscious Mind</p>
@@ -31,7 +31,7 @@ function Allbooks() {
         </div>
         <div className="book-card">
           <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRFiDRQ7a-Oo-CnMmnbIMApP1Cq9B5bYx-UA&usqp=CAU"
+            src="/assets/images/library-placeholder.svg"
             alt=""
           ></img>
           <p className="bookcard-title">Elon Musk</p>
@@ -43,7 +43,7 @@ function Allbooks() {
         </div>
         <div className="book-card">
           <img
-            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-Rb2t6jA5ml7n57qdTZbAOWX1qSfsLCbaOA&usqp=CAU"
+            src="/assets/images/library-placeholder.svg"
             alt=""
           ></img>
           <p className="bookcard-title">The Subtle Art Of Not Giving A Fuck</p>

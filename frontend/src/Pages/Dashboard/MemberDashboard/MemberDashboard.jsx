@@ -130,7 +130,7 @@ function MemberDashboard() {
             <div className="user-details-topbar">
               <img
                 className="user-profileimage"
-                src="./assets/images/Profile.png"
+                src="/assets/images/profile-placeholder.svg"
                 alt=""
               ></img>
               <div className="user-info">
