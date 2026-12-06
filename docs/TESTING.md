@@ -44,3 +44,7 @@ No live database, browser session, deployment or actual network isolation has be
 ## Post-media-cleanup validation
 
 [Run 47533943980](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47533943980) passed 7/7 jobs at commit `968f7dbb182113dc5a9eabbaf8f493737bf307e0`; 10 tests passed, frontend audit 0, backend audit 2 Moderate, custom Semgrep 0 findings, no Gitleaks leaks, both application image gates passed. Later release-preparation edits require their own validation.
+
+## Rewritten history validation — December 6, 2026
+
+[Run 47621967260](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47621967260), rewritten main `5c2baaf818c84c9b19071ad915194d8824496083`: all seven jobs passed, 10/10 backend mocked tests, frontend audit zero findings, backend audit two Moderate, four custom Semgrep rules on seven files zero findings, Gitleaks no leaks, both application image gates passed. The current source tree was preserved during history cleanup. Historical CI runs refer to pre-rewrite commit identifiers; no claim of live browser/database or network isolation validation is made.

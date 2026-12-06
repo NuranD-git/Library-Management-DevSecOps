@@ -44,7 +44,7 @@ The [security workflow](.github/workflows/security.yml) includes backend regress
 
 ## Publication status
 
-The [post-media-cleanup validation](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47533943980) passed all seven jobs. The repository remains a private evidence archive because historical commits contain inherited illustrations with unverified redistribution rights. See [publication review](docs/PUBLICATION-REVIEW.md) for the clean-source publication plan. Live browser, database and isolation tests remain outstanding.
+The [post-media-cleanup validation](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47533943980) passed all seven jobs. On December 6, 2026, all three branch histories were rewritten to remove inherited images and contact placeholders. The [post-rewrite validation](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47621967260) passed all seven jobs. The repository remains private: targeted images are absent from all 15 reachable commits, but two original images were still retrievable by old commit ID during verification. See [publication review](docs/PUBLICATION-REVIEW.md) for current release blockers. Earlier CI evidence and PDF commit references refer to superseded history. Live browser, database and isolation tests remain outstanding.
 
 ## Documentation
 
