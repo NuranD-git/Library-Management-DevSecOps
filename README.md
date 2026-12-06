@@ -4,7 +4,7 @@
 
 A security-focused adaptation of an existing MIT-licensed MERN library management application. The academic project combined STRIDE threat modelling, secure coding, containerization and automated security scanning.
 
-> Reviewed source snapshot; validation in progress. This repository is not a production-ready application. Do not deploy publicly or use real library/member data. Automated CI validation passed on the dated snapshot below; live application testing remains pending.
+> Academic security lab and portfolio project. Automated CI validation has passed all seven jobs on the dated snapshots below. Not production-ready: do not deploy publicly or use real library/member data. Live application testing remains pending.
 
 ## My contribution
 
@@ -42,9 +42,9 @@ The [security workflow](.github/workflows/security.yml) includes backend regress
 
 [Read the sanitized portfolio technical report (PDF)](reports/Library-Management-DevSecOps-Technical-Report.pdf). This report distinguishes original group contributions from later AI-assisted portfolio changes and records the verified source snapshot and residual risks.
 
-## Publication status
+## Publication and validation scope
 
-The [post-media-cleanup validation](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47533943980) passed all seven jobs. On December 6, 2026, all three branch histories were rewritten to remove inherited images and contact placeholders. The [post-rewrite validation](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47621967260) passed all seven jobs. The repository remains private: targeted images are absent from all 15 reachable commits, but two original images were still retrievable by old commit ID during verification. See [publication review](docs/PUBLICATION-REVIEW.md) for current release blockers. Earlier CI evidence and PDF commit references refer to superseded history. Live browser, database and isolation tests remain outstanding.
+The [post-rewrite validation](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47621967260) and [subsequent documentation validation](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47622403718) passed all seven jobs on December 6, 2026. The portfolio source was sanitized and all three branch histories were rewritten to remove identified inherited media and contact placeholders. Residual historical object access remains possible; full third-party media rights clearance is not established. See [publication review](docs/PUBLICATION-REVIEW.md). Earlier CI evidence and PDF commit references describe pre-rewrite snapshots. Live browser, database and network isolation tests remain outstanding.
 
 ## Documentation
 
