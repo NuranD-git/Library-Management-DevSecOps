@@ -8,7 +8,7 @@ A security-focused adaptation of an existing MIT-licensed MERN library managemen
 
 ## My contribution
 
-**NuranD-git — Member 4: DevSecOps Pipeline Implementation & Security Automation**
+**[nuranlk](https://github.com/nuranlk) (formerly NuranD-git) — Member 4: DevSecOps Pipeline Implementation & Security Automation**
 
 The submitted group report (Appendix C, p. 24) assigns me GitHub Actions CI/CD, four security checks, secrets management, dependency and Docker image upgrades, and repository documentation. The original Nuran branch contains 21 commits attributed to my GitHub account. See [contributions](docs/CONTRIBUTIONS.md) for evidence and team attribution.
 
@@ -36,7 +36,7 @@ The original branches have distinct histories and security implementations. This
 
 ## DevSecOps validation
 
-The [security workflow](.github/workflows/security.yml) includes backend regression tests, frontend build, Semgrep, npm audit, Gitleaks and Trivy. High/Critical dependency and image findings block the workflow. See [pipeline policy](docs/CI-CD-PIPELINE.md) and [Actions](https://github.com/NuranD-git/Library-Management-DevSecOps/actions). The [first portfolio run](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47496721575) passed all 10 backend regression tests, frontend build, Semgrep and Gitleaks; dependency and container gates failed. The [subsequent main run](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47499388170) passed six of seven jobs. The [Vite migration preview](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47500039775) built successfully and reported zero frontend npm vulnerabilities. Its exact verified lockfile is included in this integrated snapshot; the [integrated validation run](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47532604322) passed all seven jobs on December 5, 2026. Ten mocked backend regression tests passed; frontend npm audit reported zero findings and backend audit reported two Moderate findings. Both image scans passed the High/Critical gate. See [verified results and remediation](docs/TESTING.md).
+The [security workflow](.github/workflows/security.yml) includes backend regression tests, frontend build, Semgrep, npm audit, Gitleaks and Trivy. High/Critical dependency and image findings block the workflow. See [pipeline policy](docs/CI-CD-PIPELINE.md) and [Actions](https://github.com/nuranlk/Library-Management-DevSecOps/actions). The [first portfolio run](https://github.com/nuranlk/Library-Management-DevSecOps/actions/runs/47496721575) passed all 10 backend regression tests, frontend build, Semgrep and Gitleaks; dependency and container gates failed. The [subsequent main run](https://github.com/nuranlk/Library-Management-DevSecOps/actions/runs/47499388170) passed six of seven jobs. The [Vite migration preview](https://github.com/nuranlk/Library-Management-DevSecOps/actions/runs/47500039775) built successfully and reported zero frontend npm vulnerabilities. Its exact verified lockfile is included in this integrated snapshot; the [integrated validation run](https://github.com/nuranlk/Library-Management-DevSecOps/actions/runs/47532604322) passed all seven jobs on December 5, 2026. Ten mocked backend regression tests passed; frontend npm audit reported zero findings and backend audit reported two Moderate findings. Both image scans passed the High/Critical gate. See [verified results and remediation](docs/TESTING.md).
 
 ## Technical report
 
@@ -44,7 +44,7 @@ The [security workflow](.github/workflows/security.yml) includes backend regress
 
 ## Publication and validation scope
 
-The [post-rewrite validation](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47621967260) and [subsequent documentation validation](https://github.com/NuranD-git/Library-Management-DevSecOps/actions/runs/47622403718) passed all seven jobs on December 6, 2026. The portfolio source was sanitized and all three branch histories were rewritten to remove identified inherited media and contact placeholders. Residual historical object access remains possible; full third-party media rights clearance is not established. See [publication review](docs/PUBLICATION-REVIEW.md). Earlier CI evidence and PDF commit references describe pre-rewrite snapshots. Live browser, database and network isolation tests remain outstanding.
+The [post-rewrite validation](https://github.com/nuranlk/Library-Management-DevSecOps/actions/runs/47621967260) and [subsequent documentation validation](https://github.com/nuranlk/Library-Management-DevSecOps/actions/runs/47622403718) passed all seven jobs on December 6, 2026. The portfolio source was sanitized and all three branch histories were rewritten to remove identified inherited media and contact placeholders. Residual historical object access remains possible; full third-party media rights clearance is not established. See [publication review](docs/PUBLICATION-REVIEW.md). Earlier CI evidence and PDF commit references describe pre-rewrite snapshots. Live browser, database and network isolation tests remain outstanding.
 
 ## Documentation
 
@@ -60,3 +60,5 @@ The [post-rewrite validation](https://github.com/NuranD-git/Library-Management-D
 - Reference snapshots: [master 050f1c3](https://github.com/ChamikaR04/DevOps_Project/commit/050f1c3d6dd808bb57e2eae159630262badb3d31), [Nuran 414289a](https://github.com/ChamikaR04/DevOps_Project/commit/414289aedb68b584b17615f87426d250327fb183).
 - Team redistribution permission confirmed by the portfolio maintainer.
 - Original [MIT license](LICENSE) retained. No claim of sole authorship.
+
+Account name note: the portfolio maintainer changed their GitHub username from `NuranD-git` to `nuranlk` on December 7, 2026. Dated reports and original commit evidence retain their historical attribution; the current profile is [nuranlk](https://github.com/nuranlk).
